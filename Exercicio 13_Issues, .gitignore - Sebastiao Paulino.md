@@ -81,3 +81,6 @@ git commit -m "fix: remove config.local.json do rastreamento e adiciona ao .giti
 (Nota: Em Conventional Commits, além do prefixo adequado — feat, fix, docs, refactor —, usa-se letra minúscula após os dois pontos e o verbo no modo imperativo/presente do indicativo, como "adiciona", "corrige", "atualiza", "renomeia", em vez do passado).
 
 ## 6 - README. Escreva um README.md completo (título, descrição, instalação, uso, licença) para um projeto seu. Envie o link do arquivo no GitHub.
+
+* **Link do arquivo no GitHub:** https://github.com/cebaspc-coder/exercicio-13-git/blob/main/README.md
+* **Estrutura incluída no `README.md`:** Título do projeto, descrição funcional, lista de funcionalidades, passo a passo de instalação (clone, ambiente virtual e dependências), exemplos de uso via terminal e definição de licença (MIT).
