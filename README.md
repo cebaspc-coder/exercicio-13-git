@@ -12,7 +12,7 @@ Ferramenta em linha de comando desenvolvida em Python para testar a disponibilid
 
 1. Clone este repositório para a sua máquina local:
    ```bash
-   git clone [https://github.com/cebaspc-coder/exercicio-13-git.git](https://github.com/cebaspc-coder/exercicio-13-git.git)
+   git clone https://github.com/cebaspc-coder/exercicio-13-git.git
    ```
 
 2. Acesse o diretório do projeto:
