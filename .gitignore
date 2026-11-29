@@ -1,1 +1,24 @@
+# Dependências e ambientes virtuais (Python)
+venv/
+.venv/
+env/
+
+# Arquivos compilados e cache de bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.local
+*.key
 config.local.json
+
+# Arquivos gerados pelo sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

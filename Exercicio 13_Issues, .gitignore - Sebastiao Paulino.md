@@ -60,6 +60,11 @@ desktop.ini
 
 ## 4 - Segredo versionado. Simule um arquivo config.local.json já commitado e remova-o do rastreamento com git rm --cached, passando a ignorá-lo. Explique por que isso é importante para a segurança.
 
+**Comandos executados na simulação:**
+
+**Comandos executados na simulação:**
+
+```bash
 echo '{"api_key": "SEGREDO_12345", "db_password": "senha_secreta"}' > config.local.json
 git add config.local.json
 git commit -m "chore: adiciona arquivo de configuracao local"
@@ -68,6 +73,18 @@ git rm --cached config.local.json
 echo "config.local.json" >> .gitignore
 git add .gitignore
 git commit -m "fix: remove config.local.json do rastreamento e adiciona ao .gitignore"
+```
+**Por que isso é importante para a segurança?**
+
+* **Proteção de credenciais em repositórios remotos:** Ficheiros de configuração local costumam armazenar senhas de banco de dados, chaves de API e *tokens* privados. Se continuarem rastreados, qualquer pessoa com acesso ao repositório (ou qualquer utilizador na internet, caso o repositório seja público) poderá ler essas credenciais e comprometer servidores ou contas na nuvem.
+* **Preservação do ambiente local:** O parâmetro `--cached` remove o ficheiro do controlo de versão sem o apagar do disco do programador, permitindo que a aplicação continue a funcionar localmente enquanto o `.gitignore` impede que futuras alterações voltem a ser enviadas ao GitHub.
+* **Nota adicional de segurança:** Como o ficheiro já existia num *commit* anterior do histórico, em cenários reais também é obrigatório **revogar e gerar novas chaves/senhas** (e, se necessário, limpar o histórico com ferramentas como `git filter-repo`), pois o conteúdo antigo permanece acessível nos *commits* anteriores.
+
+**Por que isso é importante para a segurança?**
+
+* **Proteção de credenciais em repositórios remotos:** Ficheiros de configuração local costumam armazenar senhas de banco de dados, chaves de API e *tokens* privados. Se continuarem rastreados, qualquer pessoa com acesso ao repositório (ou qualquer utilizador na internet, caso o repositório seja público) poderá ler essas credenciais e comprometer servidores ou contas na nuvem.
+* **Preservação do ambiente local:** O parâmetro `--cached` remove o ficheiro do controlo de versão sem o apagar do disco do programador, permitindo que a aplicação continue a funcionar localmente enquanto o `.gitignore` impede que futuras alterações voltem a ser enviadas ao GitHub.
+* **Nota adicional de segurança:** Como o ficheiro já existia num *commit* anterior do histórico, em cenários reais também é obrigatório **revogar e gerar novas chaves/senhas** (e, se necessário, limpar o histórico com ferramentas como `git filter-repo`), pois o conteúdo antigo permanece acessível nos *commits* anteriores.
 
 ## 5 - Conventional Commits. Reescreva as mensagens abaixo no padrão Conventional Commits: "adicionei login", "bug resolvido", "mexi no readme", "mudei uns nomes de variável".
 
