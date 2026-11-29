@@ -62,8 +62,6 @@ desktop.ini
 
 **Comandos executados na simulação:**
 
-**Comandos executados na simulação:**
-
 ```bash
 echo '{"api_key": "SEGREDO_12345", "db_password": "senha_secreta"}' > config.local.json
 git add config.local.json
